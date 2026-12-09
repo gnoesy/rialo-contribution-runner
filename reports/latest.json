@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T09:12:25.792Z",
+  "checkedAt": "2026-12-09T09:19:04.823Z",
   "networks": [
     {
       "url": "https://devnet.rialo.io:4101",
       "health": "ok",
-      "height": "7112059",
+      "height": "7706385",
       "configHash": "999600391772266129",
-      "latencyMs": 2341,
+      "latencyMs": 3998,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
@@ -30,9 +30,9 @@
     {
       "url": "https://devnet.rialo.io",
       "health": "ok",
-      "height": "7112059",
+      "height": "7706385",
       "configHash": "999600391772266129",
-      "latencyMs": 2269,
+      "latencyMs": 2031,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
@@ -55,9 +55,9 @@
     {
       "url": "https://testnet.rialo.io:4101",
       "health": "ok",
-      "height": "27469753",
+      "height": "28159789",
       "configHash": "13223746993924564309",
-      "latencyMs": 2247,
+      "latencyMs": 2159,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
