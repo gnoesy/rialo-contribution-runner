@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T17:04:26.835Z",
+  "checkedAt": "2026-12-17T12:08:37.774Z",
   "networks": [
     {
       "url": "https://devnet.rialo.io:4101",
       "health": "ok",
-      "height": "12067093",
+      "height": "12538274",
       "configHash": "999600391772266129",
-      "latencyMs": 2115,
+      "latencyMs": 2029,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
@@ -30,9 +30,9 @@
     {
       "url": "https://devnet.rialo.io",
       "health": "ok",
-      "height": "12067093",
+      "height": "12538274",
       "configHash": "999600391772266129",
-      "latencyMs": 2030,
+      "latencyMs": 1925,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
@@ -53,29 +53,7 @@
       }
     },
     {
-      "url": "https://testnet.rialo.io:4101",
-      "health": "ok",
-      "height": "33178653",
-      "configHash": "13223746993924564309",
-      "latencyMs": 2030,
-      "programs": {
-        "medianAggregatorId": {
-          "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
-          "state": "absent"
-        },
-        "registryProgramId": {
-          "address": "3nmnQVAgKaBrWiauqdEwoSqa8rVACjEbZVcGH5VeVn62",
-          "state": "absent"
-        },
-        "subscriberProgramId": {
-          "address": "95uDFDmcDHB32zpBzfaaXhmVNeJ5PAt2FaFw4nPknuho",
-          "state": "absent"
-        },
-        "globalIndex": {
-          "address": "3UBDAjfooL8e64tTRtJAgP9RXj15qfZx1TZ2faLKz35y",
-          "state": "absent"
-        }
-      }
+      "health": "unverified"
     }
   ],
   "agp": {
