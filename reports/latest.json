@@ -1,38 +1,16 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T17:50:38.042Z",
+  "checkedAt": "2026-12-20T15:24:54.086Z",
   "networks": [
     {
-      "url": "https://devnet.rialo.io:4101",
-      "health": "ok",
-      "height": "13867313",
-      "configHash": "999600391772266129",
-      "latencyMs": 1858,
-      "programs": {
-        "medianAggregatorId": {
-          "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
-          "state": "absent"
-        },
-        "registryProgramId": {
-          "address": "3nmnQVAgKaBrWiauqdEwoSqa8rVACjEbZVcGH5VeVn62",
-          "state": "absent"
-        },
-        "subscriberProgramId": {
-          "address": "95uDFDmcDHB32zpBzfaaXhmVNeJ5PAt2FaFw4nPknuho",
-          "state": "absent"
-        },
-        "globalIndex": {
-          "address": "3UBDAjfooL8e64tTRtJAgP9RXj15qfZx1TZ2faLKz35y",
-          "state": "absent"
-        }
-      }
+      "health": "unverified"
     },
     {
       "url": "https://devnet.rialo.io",
       "health": "ok",
-      "height": "13867313",
+      "height": "14401861",
       "configHash": "999600391772266129",
-      "latencyMs": 1765,
+      "latencyMs": 17936,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
@@ -55,9 +33,9 @@
     {
       "url": "https://testnet.rialo.io:4101",
       "health": "ok",
-      "height": "1252877",
+      "height": "1785097",
       "configHash": "4166413995368058409",
-      "latencyMs": 1765,
+      "latencyMs": 22189,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
@@ -69,7 +47,8 @@
         },
         "subscriberProgramId": {
           "address": "95uDFDmcDHB32zpBzfaaXhmVNeJ5PAt2FaFw4nPknuho",
-          "state": "absent"
+          "state": "unverified",
+          "error": "Network error: fetch failed. Check your internet connection and node URL."
         },
         "globalIndex": {
           "address": "3UBDAjfooL8e64tTRtJAgP9RXj15qfZx1TZ2faLKz35y",
@@ -96,10 +75,8 @@
     "publishedAt": "2026-12-16T13:15:46.747Z"
   },
   "ermacBundle": {
-    "state": "verified_public_asset",
-    "url": "https://ermac.rialo.io/assets/frost-public-key-tgtsfZiz.js",
-    "sha256": "2e5fc8a9ab654d4ca2067c70d14789da15e17e7656984fa9ff5d9560396890ac",
-    "matchesPinned": true
+    "state": "unverified",
+    "error": "fetch failed"
   },
   "canary": {
     "state": "verified",
@@ -107,7 +84,7 @@
     "estimatedFeeKelvin": "0"
   },
   "participation": {
-    "state": "blocked_programs_unavailable"
+    "state": "blocked_protocol_changed_or_unverified"
   },
   "rewardStatus": "unverified: test tokens and SDK checks are not Rialo Points or an airdrop entitlement"
 }
