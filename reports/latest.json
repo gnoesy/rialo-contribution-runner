@@ -1,38 +1,16 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T15:40:29.701Z",
+  "checkedAt": "2026-12-20T16:10:41.969Z",
   "networks": [
     {
-      "url": "https://devnet.rialo.io:4101",
-      "health": "ok",
-      "height": "14408254",
-      "configHash": "999600391772266129",
-      "latencyMs": 2030,
-      "programs": {
-        "medianAggregatorId": {
-          "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
-          "state": "absent"
-        },
-        "registryProgramId": {
-          "address": "3nmnQVAgKaBrWiauqdEwoSqa8rVACjEbZVcGH5VeVn62",
-          "state": "absent"
-        },
-        "subscriberProgramId": {
-          "address": "95uDFDmcDHB32zpBzfaaXhmVNeJ5PAt2FaFw4nPknuho",
-          "state": "absent"
-        },
-        "globalIndex": {
-          "address": "3UBDAjfooL8e64tTRtJAgP9RXj15qfZx1TZ2faLKz35y",
-          "state": "absent"
-        }
-      }
+      "health": "unverified"
     },
     {
       "url": "https://devnet.rialo.io",
       "health": "ok",
-      "height": "14408255",
+      "height": "14420703",
       "configHash": "999600391772266129",
-      "latencyMs": 2051,
+      "latencyMs": 16916,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
@@ -55,9 +33,9 @@
     {
       "url": "https://testnet.rialo.io:4101",
       "health": "ok",
-      "height": "1791457",
+      "height": "1803926",
       "configHash": "4166413995368058409",
-      "latencyMs": 2003,
+      "latencyMs": 13898,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
@@ -96,10 +74,8 @@
     "publishedAt": "2026-12-16T13:15:46.747Z"
   },
   "ermacBundle": {
-    "state": "verified_public_asset",
-    "url": "https://ermac.rialo.io/assets/frost-public-key-tgtsfZiz.js",
-    "sha256": "2e5fc8a9ab654d4ca2067c70d14789da15e17e7656984fa9ff5d9560396890ac",
-    "matchesPinned": true
+    "state": "unverified",
+    "error": "fetch failed"
   },
   "canary": {
     "state": "verified",
@@ -107,7 +83,7 @@
     "estimatedFeeKelvin": "0"
   },
   "participation": {
-    "state": "blocked_programs_unavailable"
+    "state": "blocked_protocol_changed_or_unverified"
   },
   "rewardStatus": "unverified: test tokens and SDK checks are not Rialo Points or an airdrop entitlement"
 }
