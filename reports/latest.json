@@ -1,63 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T16:30:56.085Z",
+  "checkedAt": "2026-12-22T09:49:18.109Z",
   "networks": [
     {
-      "url": "https://devnet.rialo.io:4101",
-      "health": "ok",
-      "height": "15021771",
-      "configHash": "999600391772266129",
-      "latencyMs": 1913,
-      "programs": {
-        "medianAggregatorId": {
-          "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
-          "state": "absent"
-        },
-        "registryProgramId": {
-          "address": "3nmnQVAgKaBrWiauqdEwoSqa8rVACjEbZVcGH5VeVn62",
-          "state": "absent"
-        },
-        "subscriberProgramId": {
-          "address": "95uDFDmcDHB32zpBzfaaXhmVNeJ5PAt2FaFw4nPknuho",
-          "state": "absent"
-        },
-        "globalIndex": {
-          "address": "3UBDAjfooL8e64tTRtJAgP9RXj15qfZx1TZ2faLKz35y",
-          "state": "absent"
-        }
-      }
+      "health": "unverified"
     },
     {
-      "url": "https://devnet.rialo.io",
-      "health": "ok",
-      "height": "15021770",
-      "configHash": "999600391772266129",
-      "latencyMs": 1806,
-      "programs": {
-        "medianAggregatorId": {
-          "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
-          "state": "absent"
-        },
-        "registryProgramId": {
-          "address": "3nmnQVAgKaBrWiauqdEwoSqa8rVACjEbZVcGH5VeVn62",
-          "state": "absent"
-        },
-        "subscriberProgramId": {
-          "address": "95uDFDmcDHB32zpBzfaaXhmVNeJ5PAt2FaFw4nPknuho",
-          "state": "absent"
-        },
-        "globalIndex": {
-          "address": "3UBDAjfooL8e64tTRtJAgP9RXj15qfZx1TZ2faLKz35y",
-          "state": "absent"
-        }
-      }
+      "health": "unverified"
     },
     {
       "url": "https://testnet.rialo.io:4101",
       "health": "ok",
-      "height": "2421716",
+      "height": "2886110",
       "configHash": "4166413995368058409",
-      "latencyMs": 1904,
+      "latencyMs": 1803,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
