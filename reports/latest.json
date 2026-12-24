@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T02:31:18.195Z",
+  "checkedAt": "2026-12-24T02:46:23.132Z",
   "networks": [
     {
       "health": "unverified"
@@ -11,9 +11,9 @@
     {
       "url": "https://testnet.rialo.io:4101",
       "health": "ok",
-      "height": "3907868",
+      "height": "3914037",
       "configHash": "4166413995368058409",
-      "latencyMs": 1736,
+      "latencyMs": 1859,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
@@ -35,14 +35,13 @@
     }
   ],
   "agp": {
-    "state": "verified_public_api",
-    "upcomingCount": 0,
+    "state": "unverified",
     "changeSummary": {
-      "state": "unchanged",
-      "comparable": true,
-      "addedCount": 0,
-      "removedCount": 0,
-      "changedCount": 0
+      "state": "unverified",
+      "comparable": false,
+      "addedCount": null,
+      "removedCount": null,
+      "changedCount": null
     }
   },
   "sdk": {
