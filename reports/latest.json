@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T00:51:32.872Z",
+  "checkedAt": "2026-12-27T01:06:37.435Z",
   "networks": [
     {
       "health": "unverified"
@@ -11,7 +11,7 @@
     {
       "url": "https://testnet.rialo.io:4101",
       "health": "ok",
-      "height": "5661929",
+      "height": "5668095",
       "configHash": "4166413995368058409",
       "latencyMs": 1768,
       "programs": {
