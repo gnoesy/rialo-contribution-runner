@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T16:53:47.954Z",
+  "checkedAt": "2026-12-29T17:08:52.685Z",
   "networks": [
     {
       "health": "unverified"
@@ -11,9 +11,9 @@
     {
       "url": "https://testnet.rialo.io:4101",
       "health": "ok",
-      "height": "7266797",
+      "height": "7273125",
       "configHash": "4166413995368058409",
-      "latencyMs": 1813,
+      "latencyMs": 1690,
       "programs": {
         "medianAggregatorId": {
           "address": "M4tvfJkVtzhBozkywmG45xfvBJhVqJghqSuxjEKY6Mx",
